@@ -1,0 +1,6 @@
+You: hello
+Nova: Hello! How can I help you?
+You: name
+Nova: I'm Nova, your simple AI chatbot.
+You: my name
+Nova: I'm Nova, your simple AI chatbot.
